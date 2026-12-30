@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-29 13:35:03 GMT+7",
-  "date": "2026-12-29",
+  "generated_at": "2026-12-30 12:40:24 GMT+7",
+  "date": "2026-12-30",
   "overall_status": "critical",
   "total_checks": 9,
   "checks": [
@@ -193,7 +193,7 @@
       "status": "warning",
       "total": 13,
       "old_count": 2,
-      "last_check": "29/12/2026 00:24:48",
+      "last_check": "29/12/2026 21:59:28",
       "summary": "13 van ban, 2 can ra soat (<=2022)"
     },
     {
